@@ -1,0 +1,168 @@
+export const categories = [
+  { id: 'all', name: 'All', icon: '🍴' },
+  { id: 'seafood', name: 'Seafood', icon: '🦐' },
+  { id: 'chicken', name: 'Chicken', icon: '🍗' },
+  { id: 'vegetables', name: 'Vegetables', icon: '🥬' },
+  { id: 'pork', name: 'Pork', icon: '🥩' },
+  { id: 'extras', name: 'Extras', icon: '🍚' },
+]
+
+export const foods = [
+  // Seafood
+  {
+    id: 1,
+    name: 'Garlic Butter Shrimp',
+    description: 'Juicy shrimp sautéed in rich garlic butter sauce',
+    price: 180,
+    category: 'seafood',
+    icon: '🦐',
+    badge: 'Best Seller',
+  },
+  {
+    id: 2,
+    name: 'Sweet & Sour Fish',
+    description: 'Crispy fish fillet with tangy sweet and sour sauce',
+    price: 150,
+    category: 'seafood',
+    icon: '🐟',
+  },
+  {
+    id: 3,
+    name: 'Buttered Shrimp',
+    description: 'Classic buttered shrimp with garlic bits',
+    price: 170,
+    category: 'seafood',
+    icon: '🦐',
+  },
+
+  // Chicken
+  {
+    id: 4,
+    name: 'Garlic Chicken',
+    description: 'Tender chicken cooked in savory garlic sauce',
+    price: 140,
+    category: 'chicken',
+    icon: '🍗',
+    badge: 'Popular',
+  },
+  {
+    id: 5,
+    name: 'Chicken Adobo',
+    description: 'Classic Filipino chicken adobo in soy-vinegar sauce',
+    price: 120,
+    category: 'chicken',
+    icon: '🍗',
+  },
+  {
+    id: 6,
+    name: 'Fried Chicken',
+    description: 'Crispy golden fried chicken',
+    price: 100,
+    category: 'chicken',
+    icon: '🍗',
+  },
+  {
+    id: 7,
+    name: 'Chicken Curry',
+    description: 'Creamy chicken curry with potatoes and carrots',
+    price: 130,
+    category: 'chicken',
+    icon: '🍗',
+  },
+
+  // Vegetables
+  {
+    id: 8,
+    name: 'Chopsuey',
+    description: 'Mixed vegetables stir-fried with savory sauce',
+    price: 100,
+    category: 'vegetables',
+    icon: '🥬',
+    badge: 'Healthy',
+  },
+  {
+    id: 9,
+    name: 'Pinakbet',
+    description: 'Native vegetables with shrimp paste',
+    price: 110,
+    category: 'vegetables',
+    icon: '🥬',
+  },
+  {
+    id: 10,
+    name: 'Ginisang Sayote',
+    description: 'Sautéed chayote with ground pork',
+    price: 90,
+    category: 'vegetables',
+    icon: '🥬',
+  },
+  {
+    id: 11,
+    name: 'Stir-Fry Mixed Veggies',
+    description: 'Fresh vegetables in oyster sauce',
+    price: 95,
+    category: 'vegetables',
+    icon: '🥬',
+  },
+
+  // Pork
+  {
+    id: 12,
+    name: 'Pork Adobo',
+    description: 'Classic pork adobo braised in soy and vinegar',
+    price: 130,
+    category: 'pork',
+    icon: '🥩',
+    badge: 'Local Favorite',
+  },
+  {
+    id: 13,
+    name: 'Lechon Kawali',
+    description: 'Crispy deep-fried pork belly',
+    price: 150,
+    category: 'pork',
+    icon: '🥩',
+  },
+  {
+    id: 14,
+    name: 'Pork Sinigang',
+    description: 'Sour tamarind soup with tender pork',
+    price: 140,
+    category: 'pork',
+    icon: '🥩',
+  },
+  {
+    id: 15,
+    name: 'Sweet & Sour Pork',
+    description: 'Crispy pork with bell peppers in sweet-sour sauce',
+    price: 135,
+    category: 'pork',
+    icon: '🥩',
+  },
+
+  // Extras
+  {
+    id: 16,
+    name: 'Plain Rice',
+    description: 'Steamed white rice',
+    price: 20,
+    category: 'extras',
+    icon: '🍚',
+  },
+  {
+    id: 17,
+    name: 'Garlic Rice',
+    description: 'Fragrant rice with toasted garlic',
+    price: 30,
+    category: 'extras',
+    icon: '🍚',
+  },
+  {
+    id: 18,
+    name: 'Egg (Fried)',
+    description: 'Sunny side up or scrambled',
+    price: 20,
+    category: 'extras',
+    icon: '🍳',
+  },
+]
